@@ -1,0 +1,62 @@
+{
+  "appVer": "1.0",
+  "changelog": "First online release",
+  "vers": [
+    {
+      "code": "GL",
+      "label": "GLOBAL",
+      "pkg": "com.tencent.ig",
+      "img": "src/images/ver-gl.jpg",
+      "g": "linear-gradient(135deg,#2e4a6e,#141a28)"
+    },
+    {
+      "code": "KR",
+      "label": "KOREA",
+      "pkg": "com.pubg.krmobile",
+      "img": "src/images/ver-kr.jpg",
+      "g": "linear-gradient(135deg,#3a3a6e,#181824)"
+    },
+    {
+      "code": "TW",
+      "label": "TAIWAN",
+      "pkg": "com.rekoo.pubgm",
+      "img": "src/images/ver-tw.jpg",
+      "g": "linear-gradient(135deg,#6e2e3a,#1e1418)"
+    },
+    {
+      "code": "VNG",
+      "label": "VIETNAM",
+      "pkg": "com.vng.pubgmobile",
+      "img": "src/images/ver-vng.jpg",
+      "g": "linear-gradient(135deg,#3a5a2e,#141a12)"
+    },
+    {
+      "code": "BGMI",
+      "label": "INDIA",
+      "pkg": "com.pubg.imobile",
+      "img": "src/images/ver-bgmi.jpg",
+      "g": "linear-gradient(135deg,#6e5a1e,#1c1810)"
+    },
+    {
+      "code": "FLASH",
+      "label": "FLASH",
+      "pkg": "com.tencent.igfit",
+      "img": "src/images/ver-flash.jpg",
+      "g": "linear-gradient(135deg,#5a5a1e,#1a1a10)"
+    }
+  ],
+  "paks": [
+    {
+      "id": "SKIN",
+      "name": "SKIN MENU PAK",
+      "file": "SKIN MENU.pak",
+      "url": "https://raw.githubusercontent.com/khantthuaun1813-dotcom/Khant/main/pak1/game_patch_4.7.0.21756.pak",
+      "size": "6 MB",
+      "ver": "1.0",
+      "desc": "32BIT ONLY SAFE",
+      "short": "SK",
+      "img": "src/images/pak-dream-girl.jpg",
+      "g": "linear-gradient(135deg,#3b2d6e,#151a2e)"
+    }
+  ]
+}
