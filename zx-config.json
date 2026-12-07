@@ -1,5 +1,5 @@
 {
-  "appVer": "1.0",
+  "appVer": "1.1",
   "changelog": "First online release",
   "vers": [
     {
@@ -48,10 +48,10 @@
   "paks": [
     {
       "id": "SKIN",
-      "name": "SKIN MENU PAK",
-      "file": "SKIN MENU.pak",
-      "url": "https://raw.githubusercontent.com/khantthuaun1813-dotcom/Khant/main/pak1/game_patch_4.7.0.21756.pak",
-      "size": "6 MB",
+      "name": "MENU PAK",
+      "file": "MENU.pak",
+      "url": "https://raw.githubusercontent.com/khantthuaun1813-dotcom/Khant/main/pak1/game_patch_4.7.0.21793.pak",
+      "size": "700 kb",
       "ver": "1.0",
       "desc": "32BIT ONLY SAFE",
       "short": "SK",
